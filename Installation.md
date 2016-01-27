@@ -35,15 +35,17 @@ In postgres:
 
 ```
 $ sudo -u postgres psql
-# CREATE ROLE batman WITH PASSWORD 'cocacolaamediollenar';
-# ALTER ROLE batman WITH LOGIN SUPERUSER;
-# CREATE DATABASE adkintun WITH OWNER batman;
+# CREATE ROLE <USER> WITH PASSWORD '<SECRET-KEY>';
+# ALTER ROLE <USER> WITH LOGIN SUPERUSER;
+# CREATE DATABASE adkintun WITH OWNER <USER>;
 ```
 
-If you wish to run the tests:
+If you also wish to run the tests:
 
 ```
-# CREATE DATABASE test_adkintun WITH OWNER batman;
+# CREATE ROLE user_test WITH PASSWORD 'password_test';
+# ALTER ROLE user_test WITH LOGIN SUPERUSER;
+# CREATE DATABASE adkintun_test WITH OWNER user_test;
 ```
 
 Then initiate and migrate the database:
