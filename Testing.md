@@ -1,8 +1,4 @@
-In postgres:
-
-```
-# CREATE DATABASE test_adkintun WITH OWNER batman;
-```
+Make sure that the database is properly configured as described in the [Installation Section](https://github.com/niclabs/AdkintunMobile-Server/wiki/Installation#database-configuration).
 
 To run the tests:
 
