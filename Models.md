@@ -45,6 +45,17 @@ Also, an `Event` is linked to a `Device`, and to a `Sim`.
 Relationships
 -
 
+To create a new relationship between existent elements, for example a `Sim` and a `Device`, you must add one to the special atribute of the other instance, and automatically the application will generate a link between both elements. In code, this will be something like the following example:
 
+```python
+device = Device() #Create a new Device
+sim = Sim() #Create a new Sim
+sim.devices.append(device) #Link both elements
+
+#Just for save the changes
+db.session.add(sim)
+db.session.add(device)
+db.session.commit()
+```
 
 More about the relationships implementation in the model in the [Flask-SQLAlchemy documentation.](http://flask-sqlalchemy.pocoo.org/2.1/models/#declaring-models) 
