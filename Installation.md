@@ -55,3 +55,9 @@ $ python manage.py db init
 $ python manage.py db migrate
 $ python manage.py db upgrade
 ```
+
+At last, populate the database with Carrier Data, and an Admin User
+
+```
+$ python manage.py populate
+```
