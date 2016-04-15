@@ -4,3 +4,4 @@ Welcome to the AdkintunMobile-Server wiki!
 * [Running](https://github.com/niclabs/AdkintunMobile-Server/wiki/Running)
 * [Testing](https://github.com/niclabs/AdkintunMobile-Server/wiki/Testing)
 * [Models](https://github.com/niclabs/AdkintunMobile-Server/wiki/Models)
+* [ApiREST](https://github.com/niclabs/AdkintunMobile-Server/wiki/ApiREST)
