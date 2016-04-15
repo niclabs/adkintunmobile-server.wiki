@@ -1,4 +1,4 @@
-# REST API Methods
+# Methods
 Currently the Server API has the following methods:
 * Registration (`POST`)
 * Events (`POST`)
