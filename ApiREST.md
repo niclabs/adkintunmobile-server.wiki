@@ -29,6 +29,6 @@ Authentication
 For the authentication of every request to the ApiRest from a device, it is mandatory to use a `Token`. It must be sent in a header in the following format:
 
 ```html
-"Authorization" : "token <token_value> "
+"Authorization" : "token <token_value>"
 ```
 
