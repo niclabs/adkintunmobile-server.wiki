@@ -1,6 +1,4 @@
-Application Model
------------------
-
+# Application Model
 Actually, the application database has the following model
 
 ![](https://github.com/niclabs/AdkintunMobile-Server/blob/dev/wiki/img/DiagramaER-AdkMovil.png?raw=true)
@@ -8,25 +6,19 @@ Actually, the application database has the following model
 
 The application has 3 models: `Devices`, `Sims` and `Events`.
 
-Devices
--
-
+## Devices
 The `Devices` model has a lot of arguments with information about the smartphone. The _primary key_, `device_id`, is the value of the phone `IMEI`.
 
 Also, a `Device` is linked to a list of `Events`  (in a _one-to-many_ relationship), and to a list of `Sims` (in a _many-to-many_ relationship).
 
 
-Sims
--
-
+## Sims
 The `Sims` model has a lot of arguments with information about the sim card and its `Carrier`. The _primary key_ is the sim `serial_number`.
 
 A `Sim` is linked to a list of `Events` (in a _one-to-many_ relationship), to a `Carrier` (in a _one-to-many_ relationship) and to a list of `Devices` (in a _many-to-many_ relationship).
 
 
-Events
--
-
+## Events
 The `Events` model has a lot of arguments with information about the registered event. The _primary key_, is teh `id` of the event in the database. There are 4 kind of events: `ConnectivityEvent`, `TrafficEvent`, `StateChangeEvent` and `TelephonyEvent`. At the same time, a `TrafficEvent` could be a `MobileTrafficEvent`, `WifiTrafficEvent` or an `ApplicationTrafficEvent`. Finally, a `TelephonyEvent` could be a `GsmEvent` or a `CdmaEvent`.
 
 
@@ -42,8 +34,8 @@ The `Events` model has a lot of arguments with information about the registered 
 
 Also, an `Event` is linked to a `Device`, and to a `Sim`.
 
-Relationships
--
+# Relationships
+
 
 To create a new relationship between existent elements, for example a `Sim` and a `Device`, you must add one to the special atribute of the other instance, and automatically the application will generate a link between both elements. In code, this will be something like the following example:
 
