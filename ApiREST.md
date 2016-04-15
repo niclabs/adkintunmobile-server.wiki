@@ -26,7 +26,7 @@ The reception of `Events` is made in the `/api/events` url. It receives a `JSON`
 Authentication
 -
 
-For the authentication of every request to the ApiRest from a device, it is mandatory to use a `Token`. It must be sent in a header in the following format:
+For the authentication of every request to the ApiRest from a device, it is mandatory to use a `Token`. It must be sent in a header with the following format:
 
 ```html
 "Authorization" : "token <token_value>"
