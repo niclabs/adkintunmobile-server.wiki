@@ -2,6 +2,8 @@ Módulo de administración de la base de datos mediante el navegador web.
 
 Para acceder a él se debe ingresar a la url: `/admin`
 
+Por instancia de servidor hay un solo usuario, el cual es creado al momento de guardar los registros iniciales necesarios para la aplicación.
+
 # Creación de usuario
 
 Para ingresar al admin es necesario tener un usuario, el cual es creado antes de levantar el servidor.
