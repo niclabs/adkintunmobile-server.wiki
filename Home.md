@@ -1,7 +1,7 @@
-Welcome to the AdkintunMobile-Server wiki!
+# Welcome to the AdkintunMobile-Server wiki!
 
 * [Installation](https://github.com/niclabs/AdkintunMobile-Server/wiki/Installation)
 * [Running](https://github.com/niclabs/AdkintunMobile-Server/wiki/Running)
 * [Testing](https://github.com/niclabs/AdkintunMobile-Server/wiki/Testing)
 * [Models](https://github.com/niclabs/AdkintunMobile-Server/wiki/Models)
-* [ApiREST](https://github.com/niclabs/AdkintunMobile-Server/wiki/ApiREST)
+* [REST API](https://github.com/niclabs/AdkintunMobile-Server/wiki/REST-API)
