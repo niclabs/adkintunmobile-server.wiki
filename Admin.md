@@ -10,7 +10,7 @@ Para ingresar al admin es necesario tener un usuario, el cual es creado antes de
 
 #### Datos de usuario
 
-Los datos del usuario se encuentran el archivo config
+Los datos del usuario se encuentran el archivo `config.py`
 
 ```python
 class AdminUser():
