@@ -19,3 +19,7 @@ Aquí se encuentra la visualización de los reportes generados por el procesamie
 ### Scheduler
 
 Módulo encargado de ejecutar periódicamente los métodos ofrecidos por app/report. El inicio del scheduler se encuentra en app/init, de manera que al levantar el servidor se ejecute el servicio automáticamente.
+
+### Test
+
+Los test para los reportes se encuentran en el archivo tests/report/save_daily_report
