@@ -1,7 +1,7 @@
 # Application Model
 Actually, the application database has the following model
 
-![](https://lh6.googleusercontent.com/pcv0Q2cta8Xx6pgNjWj2fkUGHkacGx2VDM3WnNMkXOcT2fGoiHPL7IR3xFPQCvpNNz73yjrG=w1366-h651-rw)
+![](https://github.com/niclabs/adkintunmobile-server/blob/master/wiki/img/DiagramaER-AdkMovil.png|alt=models)
 
 
 The application has 3 models: `Devices`, `Sims` and `Events`.
